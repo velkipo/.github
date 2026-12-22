@@ -13,6 +13,7 @@ All contributions across `velkipo_` repositories must follow these rules:
 
 ## Reporting Bugs & Sending Feedback
 
+- **Best-Effort Maintenance:** All `velkipo_` projects are maintained independently on a voluntary, best-effort basis without commercial SLAs or guaranteed response times.
 - **Preferred:** Use the official **`/report`** web form linked in the project's `README.md` (with built-in spam protection and optional client-side log anonymization).
 - Alternatively, open a structured issue using the repository's issue templates.
 - Never attach personal data (real phone numbers, private IPs, email addresses, account IDs, or unredacted logs).
