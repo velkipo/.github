@@ -6,9 +6,9 @@ Thank you for helping improve our free and open-source software. For project-spe
 
 All contributions across `velkipo_` repositories must follow these rules:
 
-- **100% Free & Open Source (`GNU GPLv3`):** Code, assets, and dependencies must remain compatible with `GPL-3.0-or-later` (`SPDX-License-Identifier: GPL-3.0-or-later` where applicable). No proprietary SDKs, Google Play Services, Firebase, analytics, telemetry, or advertising.
+- **100% Free & Open Source (`GNU GPLv3` / REUSE):** Code, assets, and dependencies must remain compatible with `GPL-3.0-or-later` and follow the **REUSE Specification** (`SPDX-FileCopyrightText` / `SPDX-License-Identifier` headers or `REUSE.toml` coverage, with full texts under `LICENSES/`). No proprietary SDKs, Google Play Services, Firebase, analytics, telemetry, or advertising. `velkipo_` is non-commercial and does not request or accept donations or sponsorships.
 - **Minimal Permissions & Offline First:** Apps start with `0` permissions whenever technically viable (and never declare `android.permission.INTERNET` without explicit justification). Websites operate without tracking cookies or third-party analytics.
-- **Accessibility First:** Keep contrast clear, provide semantic accessibility labels (`contentDescription` / `aria-label`), preserve full keyboard / D-pad navigation, and avoid interactions that rely solely on complex touch gestures.
+- **Accessibility First:** Aim for the highest practical level of accessibility aligned with European standard **`UNE-EN 301 549`**, **`WCAG 2.2 AA/AAA`**, and **`W3C COGA`** cognitive guidance—keep contrast clear, provide semantic accessibility labels (`contentDescription` / `aria-label`), preserve full keyboard / D-pad / Switch Access navigation, and avoid interactions that rely solely on complex touch gestures.
 - **Inclusive, Plain Language:** Keep user-facing wording simple, jargon-free, gender-neutral, and free of overly regional idioms across all languages.
 
 ## Reporting Bugs & Sending Feedback
