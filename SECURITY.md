@@ -15,3 +15,11 @@ Instead, use one of these private channels:
 3. **Email Fallback:** if neither channel above is available for a repository, contact **hello@velkipo.dev** with a clear description, affected version, and reproduction steps.
 
 We will acknowledge receipt and keep you updated as we investigate and prepare a fix.
+
+## EU Cyber Resilience Act (CRA) & Supply Chain Standards (Voluntary)
+
+Although `velkipo_` repositories are non-commercial free and open-source software outside the mandatory commercial scope of the **EU Cyber Resilience Act (Regulation (EU) 2024/2847)**, we voluntarily adhere to its technical and transparency practices:
+
+- Private vulnerability handling via GitHub Private Vulnerability Reporting, official `/report` web forms, and `/.well-known/security.txt` (RFC 9116).
+- Automated dependency monitoring (`Dependabot`), pinned CI actions, and verifiable release checksums (`.sha256`).
+- Progressive adoption of machine-readable **CycloneDX** Software Bills of Materials (SBOM) in automated releases.
